@@ -1,7 +1,13 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import SiteHeader from './components/SiteHeader.vue'
+import SiteFooter from './components/SiteFooter.vue'
+import HomeView from './views/HomeView.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <SiteHeader />
+  <main>
+    <HomeView />
+  </main>
+  <SiteFooter />
 </template>

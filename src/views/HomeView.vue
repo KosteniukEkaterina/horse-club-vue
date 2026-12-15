@@ -2,10 +2,10 @@
 import ArrowIcon from '../components/ArrowIcon.vue'
 
 const services = [
-  { number: '01', label: 'FOR EVERY GENERATION', title: 'Horse Riding', link: '/services#riding' },
-  { number: '02', label: 'BEYOND THE ORDINARY', title: 'Trail Rides', link: '/services#trails' },
-  { number: '03', label: 'MEET YOUR COMPANION', title: 'Our Horses', link: '/horses' },
-  { number: '04', label: 'A MOMENT TO YOURSELF', title: 'Stable Café', link: '/services#cafe' }
+  { number: '01', label: 'FOR EVERY GENERATION', title: 'Horse Riding', link: '#/services#riding' },
+  { number: '02', label: 'BEYOND THE ORDINARY', title: 'Trail Rides', link: '#/services#trails' },
+  { number: '03', label: 'MEET YOUR COMPANION', title: 'Our Horses', link: '/#horses' },
+  { number: '04', label: 'A MOMENT TO YOURSELF', title: 'Stable Café', link: '#/services#cafe' }
 ]
 </script>
 
@@ -19,7 +19,7 @@ const services = [
       <p class="hero-description">
         More than a ride. A connection between freedom, nature and the spirit of the horse.
       </p>
-      <a href="/contacts" class="button button-gold">Book your ride <ArrowIcon /></a>
+      <a href="#/contacts" class="button button-gold">Book your ride <ArrowIcon /></a>
       <div class="hero-bottom">
         <span>DISCOVER THE ART OF RIDING</span>
         <span class="hero-index">01 - 05</span>
@@ -39,7 +39,7 @@ const services = [
           From your very first lesson to confident riding, we create an experience built on
           care, patience and a genuine connection with these remarkable animals.
         </p>
-        <a href="/services" class="text-link">Discover our world <ArrowIcon /></a>
+        <a href="#/services" class="text-link">Discover our world <ArrowIcon /></a>
       </div>
     </div>
   </section>
@@ -51,7 +51,7 @@ const services = [
           <p class="eyebrow">THE EXPERIENCE</p>
           <h2>Find your own rhythm.</h2>
         </div>
-        <a href="/services" class="text-link">All services <ArrowIcon /></a>
+        <a href="#/services" class="text-link">All services <ArrowIcon /></a>
       </div>
       <div class="service-grid">
         <a v-for="item in services" :key="item.number" :href="item.link" class="service-card">
@@ -78,7 +78,7 @@ const services = [
         <strong>10:00 - 18:00</strong>
         <small>Monday · Closed</small>
       </div>
-      <a href="/schedule" class="button button-outline">View schedule <ArrowIcon /></a>
+      <a href="#/contacts" class="button button-outline">Contact us <ArrowIcon /></a>
     </div>
   </section>
 </template>
